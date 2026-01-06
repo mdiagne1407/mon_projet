@@ -1,0 +1,247 @@
+/* ===== CONTAINER ===== */
+.container {
+    width: 95%;
+    max-width: 1000px;
+    margin: 60px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* ===== TABLE WRAPPER (PRO) ===== */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;     /* ✅ scroll horizontal si besoin */
+    margin-top: 15px;
+}
+
+/* ===== TABLE ===== */
+table {
+    width: 100%;
+    min-width: 700px;     /* ✅ empêche l’écrasement */
+    border-collapse: collapse;
+}
+
+/* HEADERS */
+table th {
+    background: #2e7d32;
+    color: #fff;
+    padding: 12px;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* CELLS */
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+    vertical-align: top;
+}
+
+/* STRIPES */
+table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* HOVER */
+table tr:hover {
+    background: #eef6ee;
+}
+
+/* ===== DESCRIPTION (CAS LOURD) ===== */
+td.description {
+    max-width: 300px;
+    word-break: break-word;
+    white-space: normal;
+    line-height: 1.4;
+}
+
+/* ===== STOCK ===== */
+.stock-ok {
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}
+
+.stock-zero {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ===== BOUTONS ===== */
+.btn {
+    padding: 6px 12px;
+    border-radius: 5px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+    display: inline-block;
+    margin: 2px 0;
+}
+
+.btn-add {
+    background: #2e7d32;
+}
+
+.btn-edit {
+    background: #f9a825;
+}
+
+.btn-delete {
+    background: #c62828;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* ===== FORMULAIRE ===== */
+.form-group {
+    margin-bottom: 15px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    outline: none;
+    border-color: #2e7d32;
+    box-shadow: 0 0 5px rgba(46,125,50,0.3);
+}
+
+/* BOUTON FORM */
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background: #2e7d32;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-submit:hover {
+    background: #256428;
+}
+
+/* LIEN RETOUR */
+.link-back {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #c62828;
+    text-decoration: none;
+}
+
+.link-back:hover {
+    text-decoration: underline;
+}
+
+/* ===== DASHBOARD ===== */
+.dashboard-header {
+    margin-bottom: 20px;
+}
+
+.dashboard-header h2 {
+    margin: 0;
+    color: #2e7d32;
+}
+
+.dashboard-role {
+    color: #777;
+    font-size: 14px;
+}
+
+/* STATS */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.stat-card {
+    background: #f9f9f9;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.stat-card h3 {
+    margin: 0;
+    font-size: 28px;
+    color: #2e7d32;
+}
+
+.stat-card p {
+    margin: 5px 0 0;
+    color: #555;
+    font-size: 14px;
+}
+
+.stat-danger h3 {
+    color: #c62828;
+}
+
+/* ACTIONS */
+.dashboard-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.action-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 18px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.action-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.action-card.green {
+    border-left: 6px solid #2e7d32;
+}
+
+.action-card.red {
+    border-left: 6px solid #c62828;
+}
+
+.action-card h4 {
+    margin: 10px 0 0;
+    font-size: 16px;
+}
